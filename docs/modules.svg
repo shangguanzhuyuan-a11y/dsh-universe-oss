@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="660" viewBox="0 0 1000 660" font-family="-apple-system,'Segoe UI','Microsoft YaHei',sans-serif">
+  <defs>
+    <marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L10,4 L0,8 z" fill="#555"/>
+    </marker>
+  </defs>
+
+  <rect width="1000" height="660" fill="#ffffff"/>
+  <text x="40" y="48" font-size="22" font-weight="600" fill="#111111">dsh-universe-oss · 模块</text>
+  <text x="40" y="74" font-size="13" fill="#666666">插件在宿主里；服务在宿主外；数据在最底层，一律仓外</text>
+
+  <!-- 层1：插件 -->
+  <rect x="40" y="96" width="920" height="120" rx="10" fill="#f8fafc" stroke="#cfd6dd"/>
+  <text x="56" y="118" font-size="12" font-weight="600" fill="#1f6feb">① 宿主内 · 插件</text>
+
+  <rect x="56" y="128" width="160" height="70" rx="8" fill="#ffffff" stroke="#cfd6dd"/>
+  <text x="136" y="154" text-anchor="middle" font-size="13" font-weight="600" fill="#111111">un-mind</text>
+  <text x="136" y="172" text-anchor="middle" font-size="10.5" fill="#777777">投影 / 记忆 / 唤醒</text>
+  <text x="136" y="188" text-anchor="middle" font-size="10.5" fill="#777777">心情 / 刻刀</text>
+
+  <rect x="232" y="128" width="160" height="70" rx="8" fill="#ffffff" stroke="#cfd6dd"/>
+  <text x="312" y="154" text-anchor="middle" font-size="13" font-weight="600" fill="#111111">world-core</text>
+  <text x="312" y="172" text-anchor="middle" font-size="10.5" fill="#777777">persona 注入</text>
+  <text x="312" y="188" text-anchor="middle" font-size="10.5" fill="#777777">work 不注入</text>
+
+  <rect x="408" y="128" width="160" height="70" rx="8" fill="#ffffff" stroke="#cfd6dd"/>
+  <text x="488" y="154" text-anchor="middle" font-size="13" font-weight="600" fill="#111111">un-body</text>
+  <text x="488" y="172" text-anchor="middle" font-size="10.5" fill="#777777">身体 json → 此刻</text>
+  <text x="488" y="188" text-anchor="middle" font-size="10.5" fill="#777777">body_now</text>
+
+  <rect x="584" y="128" width="160" height="70" rx="8" fill="#ffffff" stroke="#cfd6dd"/>
+  <text x="664" y="154" text-anchor="middle" font-size="13" font-weight="600" fill="#111111">zone-relay</text>
+  <text x="664" y="172" text-anchor="middle" font-size="10.5" fill="#777777">动作单 → 回执</text>
+  <text x="664" y="188" text-anchor="middle" font-size="10.5" fill="#777777">三区中继</text>
+
+  <rect x="760" y="128" width="160" height="70" rx="8" fill="#ffffff" stroke="#cfd6dd"/>
+  <text x="840" y="154" text-anchor="middle" font-size="13" font-weight="600" fill="#111111">worldview</text>
+  <text x="840" y="172" text-anchor="middle" font-size="10.5" fill="#777777">只读世界观</text>
+  <text x="840" y="188" text-anchor="middle" font-size="10.5" fill="#777777">列目录 / 读一节</text>
+
+  <!-- 插件 → 服务 -->
+  <line x1="500" y1="216" x2="500" y2="250" stroke="#555" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="512" y="238" font-size="11" fill="#888888">工具 / HTTP</text>
+
+  <!-- 层2：服务 -->
+  <rect x="40" y="252" width="920" height="120" rx="10" fill="#f8fafc" stroke="#cfd6dd"/>
+  <text x="56" y="274" font-size="12" font-weight="600" fill="#1f6feb">② 独立进程 · 服务</text>
+
+  <rect x="56" y="284" width="160" height="70" rx="8" fill="#ffffff" stroke="#cfd6dd"/>
+  <text x="136" y="310" text-anchor="middle" font-size="13" font-weight="600" fill="#111111">chat</text>
+  <text x="136" y="328" text-anchor="middle" font-size="10.5" fill="#777777">:47801 三间房</text>
+  <text x="136" y="344" text-anchor="middle" font-size="10.5" fill="#777777">只投家会话</text>
+
+  <rect x="232" y="284" width="160" height="70" rx="8" fill="#ffffff" stroke="#cfd6dd"/>
+  <text x="312" y="310" text-anchor="middle" font-size="13" font-weight="600" fill="#111111">body 引擎</text>
+  <text x="312" y="328" text-anchor="middle" font-size="10.5" fill="#777777">:47720</text>
+  <text x="312" y="344" text-anchor="middle" font-size="10.5" fill="#777777">生理 / 周期</text>
+
+  <rect x="408" y="284" width="160" height="70" rx="8" fill="#ffffff" stroke="#cfd6dd"/>
+  <text x="488" y="310" text-anchor="middle" font-size="13" font-weight="600" fill="#111111">body.exe</text>
+  <text x="488" y="328" text-anchor="middle" font-size="10.5" fill="#777777">浮球 / 壳页 :47750</text>
+  <text x="488" y="344" text-anchor="middle" font-size="10.5" fill="#777777">管 5 口 + 4 桥</text>
+
+  <rect x="584" y="284" width="160" height="70" rx="8" fill="#ffffff" stroke="#cfd6dd"/>
+  <text x="664" y="310" text-anchor="middle" font-size="13" font-weight="600" fill="#111111">phone-remote</text>
+  <text x="664" y="328" text-anchor="middle" font-size="10.5" fill="#777777">:8124 手机桥</text>
+  <text x="664" y="344" text-anchor="middle" font-size="10.5" fill="#777777">转发宿主</text>
+
+  <rect x="760" y="284" width="160" height="70" rx="8" fill="#ffffff" stroke="#cfd6dd"/>
+  <text x="840" y="310" text-anchor="middle" font-size="13" font-weight="600" fill="#111111">panel 组</text>
+  <text x="840" y="328" text-anchor="middle" font-size="10.5" fill="#777777">工作台 / 归档 / 花费</text>
+  <text x="840" y="344" text-anchor="middle" font-size="10.5" fill="#777777">47701 / 47706-09 / 47790</text>
+
+  <!-- 服务 → 数据 -->
+  <line x1="500" y1="372" x2="500" y2="406" stroke="#555" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="512" y="394" font-size="11" fill="#888888">读 / 写</text>
+
+  <!-- 层3：数据 -->
+  <rect x="40" y="408" width="920" height="150" rx="10" fill="#fff7f7" stroke="#e3b4b4"/>
+  <text x="56" y="430" font-size="12" font-weight="600" fill="#b91c1c">③ 数据 · 仓外（.gitignore 挡住）</text>
+
+  <rect x="56" y="440" width="210" height="96" rx="8" fill="#ffffff" stroke="#e3b4b4"/>
+  <text x="161" y="466" text-anchor="middle" font-size="12.5" font-weight="600" fill="#111111">worlds/&lt;world&gt;</text>
+  <text x="161" y="486" text-anchor="middle" font-size="10.5" fill="#777777">persona / 日记</text>
+  <text x="161" y="502" text-anchor="middle" font-size="10.5" fill="#777777">身体 json</text>
+
+  <rect x="282" y="440" width="210" height="96" rx="8" fill="#ffffff" stroke="#e3b4b4"/>
+  <text x="387" y="466" text-anchor="middle" font-size="12.5" font-weight="600" fill="#111111">membridge/</text>
+  <text x="387" y="486" text-anchor="middle" font-size="10.5" fill="#777777">档案 / mood</text>
+  <text x="387" y="502" text-anchor="middle" font-size="10.5" fill="#777777">wake / self</text>
+
+  <rect x="508" y="440" width="210" height="96" rx="8" fill="#ffffff" stroke="#e3b4b4"/>
+  <text x="613" y="466" text-anchor="middle" font-size="12.5" font-weight="600" fill="#111111">conversations/</text>
+  <text x="613" y="486" text-anchor="middle" font-size="10.5" fill="#777777">言行原文</text>
+  <text x="613" y="502" text-anchor="middle" font-size="10.5" fill="#777777">按天分文件</text>
+
+  <rect x="734" y="440" width="210" height="96" rx="8" fill="#ffffff" stroke="#e3b4b4"/>
+  <text x="839" y="466" text-anchor="middle" font-size="12.5" font-weight="600" fill="#111111">archive.sqlite</text>
+  <text x="839" y="486" text-anchor="middle" font-size="10.5" fill="#777777">records / days</text>
+  <text x="839" y="502" text-anchor="middle" font-size="10.5" fill="#777777">投影的落点</text>
+
+  <text x="40" y="600" font-size="12" fill="#777777">实线：调用 · 数据层：读 / 写 · 所有数据不进 git，发布前 git status --ignored</text>
+  <text x="40" y="622" font-size="12" fill="#777777">客户端 qing-* 与抓取脚本不在这一版（前端先不写；抓取跟平台风控走）</text>
+</svg>

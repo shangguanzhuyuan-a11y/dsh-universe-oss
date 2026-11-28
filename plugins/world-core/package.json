@@ -1,0 +1,9 @@
+{
+  "name": "@local/world-core",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "世界内核：按会话所在的世界，把 persona.md 喂进系统提示词最前那格。",
+  "exports": {".": "./index.js"},
+  "dsh": {"bundle": {"patch": "./cordis.patch.yml"}}
+}

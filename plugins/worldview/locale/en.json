@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Worldview",
+    "description": "List and read setting files of a world, grouped by file name; a Settings page previews them.",
+    "detail": "docs/DETAIL.md"
+  }
+}

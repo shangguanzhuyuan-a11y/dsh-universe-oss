@@ -1,0 +1,7 @@
+# 世界内核：人设注入（2026-11-25 起，替 dsh-world 那一格）
+- insert:
+    - id: world-core
+      name: '@local/world-core'
+      config:
+        enabled: true
+        maxChars: 4000

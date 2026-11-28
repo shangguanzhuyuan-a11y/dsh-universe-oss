@@ -1,0 +1,6 @@
+{
+  "world": "demo",
+  "mood": "calm",
+  "notes": ["这是假数据，不是任何人的日记", "把你自己的状态写进 data/state.json"],
+  "updatedAt": "2026-01-01T00:00:00Z"
+}

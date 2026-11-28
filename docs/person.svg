@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="880" viewBox="0 0 1000 880" font-family="-apple-system,'Segoe UI','Microsoft YaHei',sans-serif">
+  <defs>
+    <marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L10,4 L0,8 z" fill="#555"/>
+    </marker>
+    <marker id="b" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L10,4 L0,8 z" fill="#7c3aed"/>
+    </marker>
+  </defs>
+
+  <rect width="1000" height="880" fill="#ffffff"/>
+  <text x="40" y="46" font-size="22" font-weight="600" fill="#111111">人 · 四块</text>
+  <text x="40" y="70" font-size="13" fill="#666666">人设写死，人格靠纠正，身体给此刻，记忆按幂律沉</text>
+
+  <!-- 人设 -->
+  <rect x="40" y="100" width="290" height="150" rx="10" fill="#f8fafc" stroke="#1f6feb"/>
+  <text x="60" y="128" font-size="14" font-weight="600" fill="#1f6feb">人设 · persona</text>
+  <text x="60" y="152" font-size="11" fill="#333333">identity.md　长相 / 气质 / 说话</text>
+  <text x="60" y="173" font-size="11" fill="#333333">形象.md　　　身高 / 三围（三源之一）</text>
+  <text x="60" y="194" font-size="11" fill="#333333">我的样子.md　更私人的自述</text>
+  <text x="60" y="215" font-size="11" fill="#333333">人设卡 / 立绘</text>
+  <text x="60" y="238" font-size="10.5" fill="#888888">改一次，整份换</text>
+
+  <!-- 人格 -->
+  <rect x="40" y="320" width="290" height="150" rx="10" fill="#fffaf2" stroke="#b45309"/>
+  <text x="60" y="348" font-size="14" font-weight="600" fill="#b45309">人格 · personality</text>
+  <text x="60" y="372" font-size="11" fill="#333333">脾气（identity 的「脾气」段）</text>
+  <text x="60" y="393" font-size="11" fill="#333333">rules.md　说话与行为的规矩</text>
+  <text x="60" y="414" font-size="11" fill="#333333">底线 / 拒绝：她自己的「我不做」</text>
+  <text x="60" y="435" font-size="11" fill="#333333">self.jsonl　刻刀（rule / refusal / wall）</text>
+  <text x="60" y="458" font-size="10.5" fill="#888888">一次一次被纠正才长出来</text>
+
+  <!-- body -->
+  <rect x="670" y="100" width="290" height="150" rx="10" fill="#f4fbf6" stroke="#15803d"/>
+  <text x="690" y="128" font-size="14" font-weight="600" fill="#15803d">身体 · body</text>
+  <text x="690" y="152" font-size="11" fill="#333333">body.json　生理值 / 周期</text>
+  <text x="690" y="173" font-size="11" fill="#333333">tune.json　节奏参数</text>
+  <text x="690" y="194" font-size="11" fill="#333333">server.mjs　算「此刻」</text>
+  <text x="690" y="215" font-size="11" fill="#333333">身体·此刻.md　一行，注入用</text>
+  <text x="690" y="238" font-size="10.5" fill="#888888">只带状态，不带数表</text>
+
+  <!-- mind -->
+  <rect x="670" y="320" width="290" height="150" rx="10" fill="#faf7ff" stroke="#7c3aed"/>
+  <text x="690" y="348" font-size="14" font-weight="600" fill="#7c3aed">记忆 · mind</text>
+  <text x="690" y="372" font-size="11" fill="#333333">conversations → events</text>
+  <text x="690" y="393" font-size="11" fill="#333333">记忆.md（人写的自足句）</text>
+  <text x="690" y="414" font-size="11" fill="#333333">认识页（旧句标 supersedes）</text>
+  <text x="690" y="435" font-size="11" fill="#333333">幂律遗忘：A=(1+age/(H/3))^-0.5</text>
+  <text x="690" y="458" font-size="10.5" fill="#888888">H = 30 × (1 + 2×重要度)</text>
+
+  <!-- 中央：提示词 -->
+  <rect x="360" y="215" width="280" height="130" rx="10" fill="#ffffff" stroke="#111111"/>
+  <text x="500" y="243" text-anchor="middle" font-size="14" font-weight="600" fill="#111111">这一轮的提示词</text>
+  <text x="500" y="267" text-anchor="middle" font-size="11" fill="#333333">① 人设 + 人格（最前，不可协商）</text>
+  <text x="500" y="288" text-anchor="middle" font-size="11" fill="#333333">② 身体·此刻 + 心情十二维</text>
+  <text x="500" y="309" text-anchor="middle" font-size="11" fill="#333333">③ recall 取出的记忆（top N）</text>
+  <text x="500" y="330" text-anchor="middle" font-size="11" fill="#333333">④ 最近的对话（最后）</text>
+
+  <!-- 四块 → 中央 -->
+  <line x1="330" y1="185" x2="356" y2="238" stroke="#555" stroke-width="1.3" marker-end="url(#a)"/>
+  <line x1="330" y1="385" x2="356" y2="322" stroke="#555" stroke-width="1.3" marker-end="url(#a)"/>
+  <line x1="670" y1="185" x2="644" y2="238" stroke="#555" stroke-width="1.3" marker-end="url(#a)"/>
+  <line x1="670" y1="385" x2="644" y2="322" stroke="#555" stroke-width="1.3" marker-end="url(#a)"/>
+
+  <!-- 回环 -->
+  <rect x="330" y="540" width="340" height="96" rx="10" fill="#fafafa" stroke="#999"/>
+  <text x="500" y="568" text-anchor="middle" font-size="13" font-weight="600" fill="#111111">会话 · 下一轮</text>
+  <text x="500" y="590" text-anchor="middle" font-size="11" fill="#777777">她说了什么 → 落 conversations</text>
+  <text x="500" y="611" text-anchor="middle" font-size="11" fill="#777777">→ 摘事件 → 改认识</text>
+  <text x="500" y="630" text-anchor="middle" font-size="10.5" fill="#999999">新的一行又回到记忆里</text>
+
+  <line x1="500" y1="345" x2="500" y2="532" stroke="#555" stroke-width="1.3" marker-end="url(#a)"/>
+  <line x1="670" y1="588" x2="676" y2="500" stroke="#7c3aed" stroke-width="1.2" stroke-dasharray="5 4" marker-end="url(#b)"/>
+  <text x="686" y="540" font-size="10.5" fill="#7c3aed">新行 / 改认识</text>
+
+  <!-- 互相影响 -->
+  <rect x="40" y="700" width="920" height="160" rx="10" fill="#fbfbfd" stroke="#cfd6dd"/>
+  <text x="60" y="726" font-size="14" font-weight="600" fill="#111111">四块怎么互相影响</text>
+
+  <text x="60" y="752" font-size="11" fill="#333333">人格 → 记忆：被纠正的话进 self.jsonl（刻刀）；她在乎什么，什么就被记得重</text>
+  <text x="60" y="774" font-size="11" fill="#333333">记忆 → 人格：反复被想起、反复被纠正的旧话，慢慢变成规矩和脾气</text>
+  <text x="60" y="796" font-size="11" fill="#333333">身体 → 心情：激素和负荷改心情的衰减速度（moodDecayScale）</text>
+  <text x="60" y="818" font-size="11" fill="#333333">心情 → 记忆：当时的十二维是这条记忆的颜色（moodAtEvent），取用时按共振加分</text>
+  <text x="60" y="840" font-size="11" fill="#333333">人设 → 全部：她怎么看自己，决定上面几条的默认值（说话方式、底线、关系的写法）</text>
+
+  <text x="40" y="878" font-size="10.5" fill="#999999">名器、性值、腔体这类只属于她自己的东西：不进仓，也不在这张图里。</text>
+</svg>

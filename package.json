@@ -1,0 +1,13 @@
+{
+  "name": "dsh-universe-oss",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "DSH 陪伴 agent 工程骨架：结构、协议、最小 demo（不含私人数据）",
+  "scripts": {
+    "demo": "node demo/server.mjs",
+    "check": "node tools/check.mjs",
+    "sync": "node tools/sync.mjs"
+  },
+  "license": "MIT"
+}

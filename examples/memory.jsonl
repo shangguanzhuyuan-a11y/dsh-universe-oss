@@ -1,0 +1,3 @@
+{"id":"mem_A1","at":"2026-11-20T10:00:00Z","text":"她喜欢先把房间收拾干净再坐下干活","importance":35,"mood":{"开心":55},"recallCount":2,"validFrom":"2026-11-20","validTo":null,"supersedes":"","kind":"event"}
+{"id":"mem_A2","at":"2026-11-20T10:05:00Z","text":"她不喜欢别人替她收拾桌子，会找不到东西","importance":40,"mood":{"烦":60},"recallCount":1,"validFrom":"2026-11-20","validTo":null,"supersedes":"","kind":"event"}
+{"id":"mem_A3","at":"2026-11-22T09:00:00Z","text":"她改名了：从现在起叫「阿岚」，旧名不再用","importance":70,"mood":{"开心":60},"recallCount":3,"validFrom":"2026-11-22","validTo":null,"supersedes":"mem_A1","kind":"semantic"}

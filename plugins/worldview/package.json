@@ -1,0 +1,31 @@
+{
+  "name": "@local/worldview",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "世界观：按文件名分类列出并读取某个世界下的设定文件；设置里一页可看、可预览。",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "locale/*.json",
+    "docs",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-settings"
+      ]
+    }
+  }
+}

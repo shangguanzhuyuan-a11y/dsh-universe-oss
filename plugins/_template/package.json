@@ -1,0 +1,16 @@
+{
+  "name": "@local/plugin-template",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "复制这个起新插件：改 name / index.js",
+  "exports": {
+    ".": "./index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": ["index.js", "cordis.patch.yml"],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" }
+  }
+}

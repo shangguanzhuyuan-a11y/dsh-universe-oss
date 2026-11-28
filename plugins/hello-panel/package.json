@@ -1,0 +1,16 @@
+{
+  "name": "@local/hello-panel",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "最小 DSH 插件壳（只有 host 半边；界面以后再做）",
+  "exports": {
+    ".": "./index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": ["index.js", "cordis.patch.yml"],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" }
+  }
+}

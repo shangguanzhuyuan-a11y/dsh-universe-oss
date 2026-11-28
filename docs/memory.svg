@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="700" viewBox="0 0 1000 700" font-family="-apple-system,'Segoe UI','Microsoft YaHei',sans-serif">
+  <defs>
+    <marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L10,4 L0,8 z" fill="#555"/>
+    </marker>
+    <marker id="b" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L10,4 L0,8 z" fill="#b45309"/>
+    </marker>
+  </defs>
+
+  <rect width="1000" height="700" fill="#ffffff"/>
+  <text x="40" y="46" font-size="22" font-weight="600" fill="#111111">记忆机制 · 怎么记、怎么忘</text>
+  <text x="40" y="70" font-size="13" fill="#666666">四层递进；原话永不删，忘是降权</text>
+
+  <!-- 四层 -->
+  <rect x="40" y="100" width="190" height="86" rx="9" fill="#f8fafc" stroke="#cfd6dd"/>
+  <text x="135" y="128" text-anchor="middle" font-size="13" font-weight="600" fill="#111111">L0 原文</text>
+  <text x="135" y="148" text-anchor="middle" font-size="10.5" fill="#777777">conversations/</text>
+  <text x="135" y="165" text-anchor="middle" font-size="10.5" fill="#777777">逐字，永不删</text>
+
+  <rect x="275" y="100" width="190" height="86" rx="9" fill="#f8fafc" stroke="#cfd6dd"/>
+  <text x="370" y="128" text-anchor="middle" font-size="13" font-weight="600" fill="#111111">L1 事件</text>
+  <text x="370" y="148" text-anchor="middle" font-size="10.5" fill="#777777">events.jsonl</text>
+  <text x="370" y="165" text-anchor="middle" font-size="10.5" fill="#777777">重要性 + 心情坐标</text>
+
+  <rect x="510" y="100" width="190" height="86" rx="9" fill="#f8fafc" stroke="#cfd6dd"/>
+  <text x="605" y="128" text-anchor="middle" font-size="13" font-weight="600" fill="#111111">L2 语义</text>
+  <text x="605" y="148" text-anchor="middle" font-size="10.5" fill="#777777">记忆.md</text>
+  <text x="605" y="165" text-anchor="middle" font-size="10.5" fill="#777777">自足一句，可读可改</text>
+
+  <rect x="745" y="100" width="190" height="86" rx="9" fill="#f8fafc" stroke="#cfd6dd"/>
+  <text x="840" y="128" text-anchor="middle" font-size="13" font-weight="600" fill="#111111">L3 认识</text>
+  <text x="840" y="148" text-anchor="middle" font-size="10.5" fill="#777777">worlds/认识/</text>
+  <text x="840" y="165" text-anchor="middle" font-size="10.5" fill="#777777">旧句不删，标 supersedes</text>
+
+  <line x1="230" y1="143" x2="265" y2="143" stroke="#555" stroke-width="1.4" marker-end="url(#a)"/>
+  <line x1="465" y1="143" x2="500" y2="143" stroke="#555" stroke-width="1.4" marker-end="url(#a)"/>
+  <line x1="700" y1="143" x2="735" y2="143" stroke="#555" stroke-width="1.4" marker-end="url(#a)"/>
+  <text x="248" y="134" text-anchor="middle" font-size="10" fill="#888888">摘要</text>
+  <text x="483" y="134" text-anchor="middle" font-size="10" fill="#888888">人写</text>
+  <text x="718" y="134" text-anchor="middle" font-size="10" fill="#888888">改口</text>
+
+  <!-- 取 -->
+  <rect x="275" y="235" width="425" height="86" rx="9" fill="#ffffff" stroke="#1f6feb"/>
+  <text x="487" y="263" text-anchor="middle" font-size="13" font-weight="600" fill="#1f6feb">取 · recall</text>
+  <text x="487" y="284" text-anchor="middle" font-size="10.5" fill="#777777">每轮取 top N：相关性 × 遗忘权重</text>
+  <text x="487" y="301" text-anchor="middle" font-size="10.5" fill="#777777">命中写 recall-hits.jsonl（温度）</text>
+
+  <line x1="370" y1="186" x2="370" y2="228" stroke="#555" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#a)"/>
+  <line x1="605" y1="186" x2="605" y2="228" stroke="#555" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#a)"/>
+
+  <!-- 注入 / 会话 -->
+  <rect x="745" y="235" width="190" height="86" rx="9" fill="#f8fafc" stroke="#cfd6dd"/>
+  <text x="840" y="263" text-anchor="middle" font-size="13" font-weight="600" fill="#111111">注入</text>
+  <text x="840" y="284" text-anchor="middle" font-size="10.5" fill="#777777">人格 + 此刻 + 记忆</text>
+  <text x="840" y="301" text-anchor="middle" font-size="10.5" fill="#777777">下一轮提示词</text>
+  <line x1="700" y1="278" x2="738" y2="278" stroke="#b45309" stroke-width="1.4" stroke-dasharray="5 4" marker-end="url(#b)"/>
+
+  <!-- 遗忘曲线 -->
+  <text x="40" y="386" font-size="14" font-weight="600" fill="#111111">忘 · 幂律遗忘</text>
+  <text x="40" y="408" font-size="11" fill="#666666">A = (1 + age/(H/3))^-1/2　H = 30 天 × (1 + 2 × 重要度)</text>
+
+  <line x1="70" y1="600" x2="440" y2="600" stroke="#999" stroke-width="1"/>
+  <line x1="70" y1="600" x2="70" y2="450" stroke="#999" stroke-width="1"/>
+  <text x="70" y="618" font-size="10" fill="#888888">0</text>
+  <text x="248" y="618" font-size="10" fill="#888888">半年</text>
+  <text x="420" y="618" font-size="10" fill="#888888">一年</text>
+  <text x="42" y="460" font-size="10" fill="#888888">1.0</text>
+  <text x="42" y="604" font-size="10" fill="#888888">0</text>
+
+  <path d="M70,450 C 96,500 122,528 149,545 S 250,566 420,577" fill="none" stroke="#1f6feb" stroke-width="2"/>
+  <path d="M70,450 C 110,492 140,518 160,523 S 300,553 420,562" fill="none" stroke="#b45309" stroke-width="2"/>
+  <text x="300" y="540" font-size="10.5" fill="#1f6feb">H=30 天 · 普通</text>
+  <text x="300" y="516" font-size="10.5" fill="#b45309">H=90 天 · 重要 ×3</text>
+
+  <!-- 复习强化 -->
+  <rect x="520" y="440" width="440" height="120" rx="9" fill="#fff7f7" stroke="#e3b4b4"/>
+  <text x="540" y="468" font-size="13" font-weight="600" fill="#b91c1c">复习强化</text>
+  <text x="540" y="492" font-size="11" fill="#333333">被取出、被复习 → 温度回升（recall-hits 的 refs 计数）</text>
+  <text x="540" y="514" font-size="11" fill="#333333">复习脚本只挑「高重要、低激活」的，列清单，不改原文</text>
+  <text x="540" y="536" font-size="11" fill="#333333">压缩：一条语义句顶掉多条流水；流水留着不删</text>
+
+  <text x="40" y="660" font-size="12" fill="#777777">忘 = 降权，不是抹掉：一年后普通条目还剩约 0.16，重要条目约 0.27。</text>
+  <text x="40" y="682" font-size="12" fill="#777777">心情另算：十二维各有半衰期（开心 3h、委屈 12h…），和记忆的遗忘是两套。</text>
+</svg>

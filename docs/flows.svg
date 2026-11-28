@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600" font-family="-apple-system,'Segoe UI','Microsoft YaHei',sans-serif">
+  <defs>
+    <marker id="a" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L9,3.5 L0,7 z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect width="1000" height="600" fill="#ffffff"/>
+  <text x="40" y="42" font-size="20" font-weight="600" fill="#111111">联动 · 四条线</text>
+  <text x="40" y="64" font-size="12" fill="#666666">每条从触发到结果；箭头是数据流，不是调用顺序的全部</text>
+
+  <!-- A -->
+  <text x="40" y="104" font-size="12" font-weight="600" fill="#1f6feb">A · 一句话 → 下一轮的记忆</text>
+  <rect x="40" y="116" width="160" height="52" rx="7" fill="#f8fafc" stroke="#cfd6dd"/><text x="120" y="138" text-anchor="middle" font-size="11">她说一句</text><text x="120" y="154" text-anchor="middle" font-size="9.5" fill="#888">会话</text>
+  <rect x="232" y="116" width="160" height="52" rx="7" fill="#f8fafc" stroke="#cfd6dd"/><text x="312" y="138" text-anchor="middle" font-size="11">落盘</text><text x="312" y="154" text-anchor="middle" font-size="9.5" fill="#888">conversations</text>
+  <rect x="424" y="116" width="160" height="52" rx="7" fill="#f8fafc" stroke="#cfd6dd"/><text x="504" y="138" text-anchor="middle" font-size="11">投影 90s</text><text x="504" y="154" text-anchor="middle" font-size="9.5" fill="#888">archive.records</text>
+  <rect x="616" y="116" width="160" height="52" rx="7" fill="#f8fafc" stroke="#cfd6dd"/><text x="696" y="138" text-anchor="middle" font-size="11">23:00 摘事件</text><text x="696" y="154" text-anchor="middle" font-size="9.5" fill="#888">events + 心情</text>
+  <rect x="808" y="116" width="152" height="52" rx="7" fill="#f8fafc" stroke="#cfd6dd"/><text x="884" y="138" text-anchor="middle" font-size="11">下一轮 recall</text><text x="884" y="154" text-anchor="middle" font-size="9.5" fill="#888">top N</text>
+  <line x1="200" y1="142" x2="228" y2="142" stroke="#555" stroke-width="1.3" marker-end="url(#a)"/>
+  <line x1="392" y1="142" x2="420" y2="142" stroke="#555" stroke-width="1.3" marker-end="url(#a)"/>
+  <line x1="584" y1="142" x2="612" y2="142" stroke="#555" stroke-width="1.3" marker-end="url(#a)"/>
+  <line x1="776" y1="142" x2="804" y2="142" stroke="#555" stroke-width="1.3" marker-end="url(#a)"/>
+
+  <!-- B -->
+  <text x="40" y="212" font-size="12" font-weight="600" fill="#7c3aed">B · 记忆取用（每轮）</text>
+  <rect x="40" y="224" width="160" height="52" rx="7" fill="#faf7ff" stroke="#d8c8f5"/><text x="120" y="246" text-anchor="middle" font-size="11">这一轮要开口</text><text x="120" y="262" text-anchor="middle" font-size="9.5" fill="#888">触发</text>
+  <rect x="232" y="224" width="160" height="52" rx="7" fill="#faf7ff" stroke="#d8c8f5"/><text x="312" y="246" text-anchor="middle" font-size="11">查档案</text><text x="312" y="262" text-anchor="middle" font-size="9.5" fill="#888">相关 × 衰减</text>
+  <rect x="424" y="224" width="160" height="52" rx="7" fill="#faf7ff" stroke="#d8c8f5"/><text x="504" y="246" text-anchor="middle" font-size="11">打分</text><text x="504" y="262" text-anchor="middle" font-size="9.5" fill="#888">+ 心情共振</text>
+  <rect x="616" y="224" width="160" height="52" rx="7" fill="#faf7ff" stroke="#d8c8f5"/><text x="696" y="246" text-anchor="middle" font-size="11">top N</text><text x="696" y="262" text-anchor="middle" font-size="9.5" fill="#888">命中写温度</text>
+  <rect x="808" y="224" width="152" height="52" rx="7" fill="#faf7ff" stroke="#d8c8f5"/><text x="884" y="246" text-anchor="middle" font-size="11">拼进提示词</text><text x="884" y="262" text-anchor="middle" font-size="9.5" fill="#888">取不到就空着</text>
+  <line x1="200" y1="250" x2="228" y2="250" stroke="#555" stroke-width="1.3" marker-end="url(#a)"/>
+  <line x1="392" y1="250" x2="420" y2="250" stroke="#555" stroke-width="1.3" marker-end="url(#a)"/>
+  <line x1="584" y1="250" x2="612" y2="250" stroke="#555" stroke-width="1.3" marker-end="url(#a)"/>
+  <line x1="776" y1="250" x2="804" y2="250" stroke="#555" stroke-width="1.3" marker-end="url(#a)"/>
+
+  <!-- C -->
+  <text x="40" y="320" font-size="12" font-weight="600" fill="#b45309">C · 夜里三班</text>
+  <rect x="40" y="332" width="160" height="52" rx="7" fill="#fffaf2" stroke="#e8d3b0"/><text x="120" y="354" text-anchor="middle" font-size="11">23:00 摘记忆</text><text x="120" y="370" text-anchor="middle" font-size="9.5" fill="#888">events</text>
+  <rect x="232" y="332" width="160" height="52" rx="7" fill="#fffaf2" stroke="#e8d3b0"/><text x="312" y="354" text-anchor="middle" font-size="11">23:05 日记</text><text x="312" y="370" text-anchor="middle" font-size="9.5" fill="#888">三式 + 她自己</text>
+  <rect x="424" y="332" width="160" height="52" rx="7" fill="#fffaf2" stroke="#e8d3b0"/><text x="504" y="354" text-anchor="middle" font-size="11">23:20 改认识</text><text x="504" y="370" text-anchor="middle" font-size="9.5" fill="#888">旧句标止</text>
+  <rect x="616" y="332" width="344" height="52" rx="7" fill="#fffaf2" stroke="#e8d3b0"/><text x="788" y="354" text-anchor="middle" font-size="11">第二天：认识页 / 日记被读取</text><text x="788" y="370" text-anchor="middle" font-size="9.5" fill="#888">没料就写「今日无」，不补</text>
+  <line x1="200" y1="358" x2="228" y2="358" stroke="#555" stroke-width="1.3" marker-end="url(#a)"/>
+  <line x1="392" y1="358" x2="420" y2="358" stroke="#555" stroke-width="1.3" marker-end="url(#a)"/>
+  <line x1="584" y1="358" x2="612" y2="358" stroke="#555" stroke-width="1.3" marker-end="url(#a)"/>
+
+  <!-- D -->
+  <text x="40" y="428" font-size="12" font-weight="600" fill="#666666">D · 开机</text>
+  <rect x="40" y="440" width="160" height="52" rx="7" fill="#fafafa" stroke="#cfd6dd"/><text x="120" y="462" text-anchor="middle" font-size="11">开机</text><text x="120" y="478" text-anchor="middle" font-size="9.5" fill="#888">登录</text>
+  <rect x="232" y="440" width="160" height="52" rx="7" fill="#fafafa" stroke="#cfd6dd"/><text x="312" y="462" text-anchor="middle" font-size="11">自启 .cmd</text><text x="312" y="478" text-anchor="middle" font-size="9.5" fill="#888">ASCII + CRLF</text>
+  <rect x="424" y="440" width="160" height="52" rx="7" fill="#fafafa" stroke="#cfd6dd"/><text x="504" y="462" text-anchor="middle" font-size="11">管家 up</text><text x="504" y="478" text-anchor="middle" font-size="9.5" fill="#888">起服务</text>
+  <rect x="616" y="440" width="160" height="52" rx="7" fill="#fafafa" stroke="#cfd6dd"/><text x="696" y="462" text-anchor="middle" font-size="11">chat / body / 桥</text><text x="696" y="478" text-anchor="middle" font-size="9.5" fill="#888">各口</text>
+  <rect x="808" y="440" width="152" height="52" rx="7" fill="#fafafa" stroke="#cfd6dd"/><text x="884" y="462" text-anchor="middle" font-size="11">状态页</text><text x="884" y="478" text-anchor="middle" font-size="9.5" fill="#888">看得到就行</text>
+  <line x1="200" y1="466" x2="228" y2="466" stroke="#555" stroke-width="1.3" marker-end="url(#a)"/>
+  <line x1="392" y1="466" x2="420" y2="466" stroke="#555" stroke-width="1.3" marker-end="url(#a)"/>
+  <line x1="584" y1="466" x2="612" y2="466" stroke="#555" stroke-width="1.3" marker-end="url(#a)"/>
+  <line x1="776" y1="466" x2="804" y2="466" stroke="#555" stroke-width="1.3" marker-end="url(#a)"/>
+
+  <text x="40" y="548" font-size="11" fill="#777777">A/B 是「对话线」，C 是「夜里线」，D 是「启动线」。三条线共用同一份数据，不互相等。</text>
+  <text x="40" y="570" font-size="11" fill="#777777">任何一条断了，其余照常；不并联、不重试到扛不住——宁可空着。手机线这一版不做。</text>
+</svg>
